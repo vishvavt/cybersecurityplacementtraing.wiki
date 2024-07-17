@@ -45,4 +45,4 @@ For GUI version please follow the steps:
 ![WIRESHACK4](https://github.com/user-attachments/assets/5c755335-1796-40a3-bc7a-c6d8c7c3e75e)
 
 
-Thats it, We learned how to capture a packet on http website using Wireshark.
+that all we learned today!
