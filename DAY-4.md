@@ -9,5 +9,10 @@ to change or go back last folder
 to change to next file
 (cd file_name)
 ![1](https://github.com/user-attachments/assets/0f1059a5-7cf1-4a13-8aa4-68c1a5e4a8e7)
+
 - To perform steganography with image and text file
+we should have a image and text file 
+open a terminal as administrator and direct you way to image location ,enter the code (copy /b kratos.jpg+Steg.txt output.jpg)  
+![0](https://github.com/user-attachments/assets/ac36ad6d-1b8f-4d16-9c5c-12bfe9c2bb91)
+
 
