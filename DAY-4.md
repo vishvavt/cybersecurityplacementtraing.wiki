@@ -14,5 +14,10 @@ to change to next file
 we should have a image and text file 
 open a terminal as administrator and direct you way to image location ,enter the code (copy /b kratos.jpg+Steg.txt output.jpg)  
 ![0](https://github.com/user-attachments/assets/ac36ad6d-1b8f-4d16-9c5c-12bfe9c2bb91)
+- changing image and text file into zip file
+![0](https://github.com/user-attachments/assets/4647918c-ccf7-4b86-9048-505c980cc977)
+- changing text and zip into image
+![0](https://github.com/user-attachments/assets/e8d39eab-3aa5-4af4-8ece-bc2e54bb9a30)
+
 
 
