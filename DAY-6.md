@@ -31,6 +31,8 @@ step 6 - To see the simulation in action click the simulation button in bottom r
 OSI stands for Open Systems Interconnection, where open stands to say non-proprietary. It is a 7-layer architecture with each layer having specific functionality to perform. All these 7 layers work collaboratively to transmit the data from one person to another across the globe.
 
 All the layers in the OSI model:
+
+![image](https://github.com/user-attachments/assets/6e0b075e-92d5-46cc-8497-ff3f736e3f97)
  
 1. Physical Layer:
 
