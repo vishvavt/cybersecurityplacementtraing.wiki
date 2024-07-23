@@ -25,3 +25,51 @@ step 5 - now go to desktop and open web browser in the PC enter this IP in searc
 step 6 - To see the simulation in action click the simulation button in bottom right corner and click the play button in play control tab 
 
 ![6](https://github.com/user-attachments/assets/00a72a80-6d9e-4ec9-938f-764199fab4e8)
+
+## Layers of OSI Model
+
+OSI stands for Open Systems Interconnection, where open stands to say non-proprietary. It is a 7-layer architecture with each layer having specific functionality to perform. All these 7 layers work collaboratively to transmit the data from one person to another across the globe.
+
+All the layers in the OSI model:
+ 
+1. Physical Layer:
+
+* Lowest layer concerned with the physical transmission of data bits.
+* Defines electrical, mechanical, procedural, and functional specifications for devices and media.
+* Examples: cables, connectors, hubs, repeaters, modems.
+
+2. Data Link Layer:
+
+* Handles error detection and correction, flow control, and access to the physical medium.
+* Transforms raw data into data frames.
+* Examples: Ethernet, Wi-Fi.
+
+3. Network Layer:
+
+* Responsible for routing data packets from source to destination across multiple networks.
+* Assigns IP addresses to devices.
+* Examples: routers, IP protocol.
+
+4.Transport Layer:
+
+* Ensures reliable end-to-end data delivery.
+* Provides error checking, flow control, and congestion control.
+* Examples: TCP, UDP.
+
+5. Session Layer:
+
+* Manages communication sessions between applications.
+* Establishes, manages, and terminates sessions.
+* Handles synchronization and checkpointing.
+
+6. Presentation Layer:
+
+* Translates data into a format suitable for the application layer.
+* Handles data encryption and compression.
+* Ensures data integrity.
+
+7. Application Layer:
+
+* Highest layer that interacts directly with users.
+* Provides network services to applications.
+* Examples: HTTP, FTP, email, file sharing.
