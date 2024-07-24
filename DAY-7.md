@@ -18,5 +18,24 @@
 
 ## DNS hosting with server simulation
 
-step 1 - After opening the software click the logical button in top left corner and drag all the devices need to build a HTTP server (2 server, a switch and a system)
+- After opening the software click the logical button in top left corner and drag all the devices need to build a HTTP server (2 server, a switch and a system)
 
+![5](https://github.com/user-attachments/assets/f701bd47-c2e9-403b-8aa3-6033b6d5db55)
+
+- change the IP address to (192.168.10.1) in desktop tab and set a DNS as (turn on the DNS in resource records to deadpool.com, change type to A round and now enter server IP address in address bar and click add button) in desktop set DNS server address as (192.168.10.1)
+
+![6](https://github.com/user-attachments/assets/0a58c2fd-9502-4294-ba76-e0034feb56f6)
+
+![5 5](https://github.com/user-attachments/assets/f3d65718-e1c8-4c75-bf48-16a2650f3ed1)
+
+- open config tab in server 1 set the gateway as static and  enter DNS server address as (192.168.10.1) press enter button
+
+![7](https://github.com/user-attachments/assets/ecc38281-d007-48be-baad-d981bc7bb0a6)
+
+- To see DNS in action open web browser in a pc and search deadpool.com 
+
+![8](https://github.com/user-attachments/assets/27231b03-c371-4353-ab3b-fc5238ba3190)
+
+- To see the simulation in operating click the simulation button in bottom right corner and click the play button in play control tab
+
+![9](https://github.com/user-attachments/assets/3dc22f19-2fe8-492f-beb3-4575dc74adca)
