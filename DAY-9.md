@@ -208,7 +208,7 @@ h1 {
     color: #ffcccc;
 }
 
-### List of all the tag used in css
+### List of all the function used in CSS
 
 
 1. **`body`**: Defines the styles for the entire document body.
@@ -282,3 +282,97 @@ h1 {
     - `color: #ffdddd;`: Sets the text color to a light red for `#emailStatus`.
     - `color: #ffcccc;`: Sets the text color to a darker red for `#passwordError`.
 
+### JavaScript program
+
+[the file should be saved as 3.js]
+ 
+document.addEventListener('DOMContentLoaded', () => {
+    const verifyEmailButton = document.getElementById('verifyEmail');
+    const emailInput = document.getElementById('email');
+    const emailStatus = document.getElementById('emailStatus');
+    
+    verifyEmailButton.addEventListener('click', () => {
+        const email = emailInput.value;
+        if (email.includes('@')) {
+            emailStatus.textContent = 'Email is valid.';
+            emailStatus.style.color = 'green';
+        } else {
+            emailStatus.textContent = 'Email is invalid.';
+            emailStatus.style.color = 'red';
+        }
+    });
+
+    const passwordInput = document.getElementById('password');
+    const showPasswordButton = document.getElementById('showPassword');
+    const passwordError = document.getElementById('passwordError');
+    
+    showPasswordButton.addEventListener('click', () => {
+        if (passwordInput.type === 'password') {
+            passwordInput.type = 'text';
+            showPasswordButton.textContent = 'Hide';
+        } else {
+            passwordInput.type = 'password';
+            showPasswordButton.textContent = 'Show';
+        }
+    });
+
+    passwordInput.addEventListener('input', () => {
+        const password = passwordInput.value;
+        const upperCaseCount = (password.match(/[A-Z]/g) || []).length;
+        const specialCharCount = (password.match(/[!@#$%^&*(),.?":{}|<>]/g) || []).length;
+        const digitCount = (password.match(/\d/g) || []).length;
+
+        if (upperCaseCount < 2 || specialCharCount < 4 || digitCount < 4) {
+            passwordError.textContent = 'Password must have at least 2 uppercase letters, 4 special characters, and 4 digits.';
+        } else {
+            passwordError.textContent = '';
+        }
+    });
+});
+
+### list of all function used in JavaScript
+
+1. **`document.addEventListener('DOMContentLoaded', () => { ... })`**: 
+   - Adds an event listener to the document that triggers when the DOM is fully loaded and parsed. This ensures that the script runs only after the HTML is ready.
+
+2. **`verifyEmailButton.addEventListener('click', () => { ... })`**: 
+   - Adds a click event listener to the `verifyEmail` button. When clicked, it checks if the email input contains an '@' character to validate the email format.
+
+3. **`const email = emailInput.value;`**: 
+   - Retrieves the current value of the email input field.
+
+4. **`if (email.includes('@')) { ... } else { ... }`**: 
+   - Checks if the email input contains an '@' character and updates the email status message and color accordingly.
+
+5. **`showPasswordButton.addEventListener('click', () => { ... })`**: 
+   - Adds a click event listener to the `showPassword` button. When clicked, it toggles the password field between 'password' and 'text' types to show or hide the password.
+
+6. **`if (passwordInput.type === 'password') { ... } else { ... }`**: 
+   - Toggles the password input field type between 'password' and 'text' and updates the button text to 'Show' or 'Hide' accordingly.
+
+7. **`passwordInput.addEventListener('input', () => { ... })`**: 
+   - Adds an input event listener to the password input field. When the user types, it checks the password against the required criteria.
+
+8. **`const password = passwordInput.value;`**: 
+   - Retrieves the current value of the password input field.
+
+9. **`const upperCaseCount = (password.match(/[A-Z]/g) || []).length;`**: 
+   - Counts the number of uppercase letters in the password.
+
+10. **`const specialCharCount = (password.match(/[!@#$%^&*(),.?":{}|<>]/g) || []).length;`**: 
+    - Counts the number of special characters in the password.
+
+11. **`const digitCount = (password.match(/\d/g) || []).length;`**: 
+    - Counts the number of digits in the password.
+
+12. **`if (upperCaseCount < 2 || specialCharCount < 4 || digitCount < 4) { ... } else { ... }`**: 
+    - Checks if the password meets the criteria of having at least 2 uppercase letters, 4 special characters, and 4 digits. If not, it displays an error message; otherwise, it clears the error message.
+
+### Final output 
+
+![OUTPUT](https://github.com/user-attachments/assets/77dfd38a-973b-46b9-9869-d1b2ab32cc76)
+
+![3](https://github.com/user-attachments/assets/945fc8ae-65ae-4169-87c0-32c74d1b7185)
+
+![OUTPUT2](https://github.com/user-attachments/assets/b6a0d384-9ab1-4185-95a2-da0226e1d267)
+ 
