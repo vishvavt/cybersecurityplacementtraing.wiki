@@ -121,7 +121,6 @@
 ### CSS program
 
 [this file should be saved as 2.CSS]
-
 body {
     font-family: Arial, sans-serif;
     margin: 0;
@@ -207,6 +206,7 @@ h1 {
 #passwordError {
     color: #ffcccc;
 }
+
 
 ### List of all the function used in CSS
 
