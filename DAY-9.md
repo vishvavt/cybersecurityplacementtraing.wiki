@@ -121,6 +121,7 @@
 ### CSS program
 
 [this file should be saved as 2.CSS]
+
 body {
     font-family: Arial, sans-serif;
     margin: 0;
